@@ -52,7 +52,7 @@ class HttpClient
             $headers = [
                 'Accept: application/json',
                 'Authorization: Bearer ' . $this->apiKey,
-                'User-Agent: eulerpool-php/1.0.0',
+                'User-Agent: eulerpool-php/1.0.1',
             ];
             curl_setopt_array($ch, [
                 CURLOPT_RETURNTRANSFER => true,
@@ -69,7 +69,6 @@ class HttpClient
             $raw = curl_exec($ch);
             $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
             $err = curl_error($ch);
-            curl_close($ch);
             if ($raw === false) {
                 $last = new EulerpoolException($err ?: 'curl failed', 0, 'request_failed');
                 continue;
