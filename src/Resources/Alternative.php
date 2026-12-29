@@ -67,12 +67,6 @@ class Alternative
         return $this->client->get('/alternative/social-mentions/' . rawurlencode($ticker), $params);
     }
 
-    /** StockTwits Sentiment API */
-    public function stocktwits(string $ticker, array $params = []): mixed
-    {
-        return $this->client->get('/alternative/stocktwits/' . rawurlencode($ticker), $params);
-    }
-
     /** Superinvestor Holdings API */
     public function superinvestorsHoldings(string $slug, array $params = []): mixed
     {

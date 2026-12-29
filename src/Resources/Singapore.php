@@ -19,12 +19,6 @@ class Singapore
         return $this->client->get('/singapore/acra', $params);
     }
 
-    /** SGX Announcements API */
-    public function announcements(array $params = []): mixed
-    {
-        return $this->client->get('/singapore/announcements', $params);
-    }
-
     /** SGX Corporate Actions API */
     public function corporateActions(array $params = []): mixed
     {

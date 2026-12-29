@@ -10,12 +10,6 @@ class Shipping
     {
     }
 
-    /** Cargo Movements */
-    public function cargoes(array $params = []): mixed
-    {
-        return $this->client->get('/shipping/cargoes', $params);
-    }
-
     /** Ports */
     public function ports(array $params = []): mixed
     {

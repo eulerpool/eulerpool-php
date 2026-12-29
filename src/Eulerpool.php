@@ -32,6 +32,7 @@ use Eulerpool\Resources\Fundamentals;
 use Eulerpool\Resources\Funds;
 use Eulerpool\Resources\Government;
 use Eulerpool\Resources\IceSwap;
+use Eulerpool\Resources\Identifiers;
 use Eulerpool\Resources\Index;
 use Eulerpool\Resources\Institutional;
 use Eulerpool\Resources\InterestRates;
@@ -89,6 +90,7 @@ class Eulerpool
     public Funds $funds;
     public Government $government;
     public IceSwap $iceSwap;
+    public Identifiers $identifiers;
     public Index $index;
     public Institutional $institutional;
     public InterestRates $interestRates;
@@ -154,6 +156,7 @@ class Eulerpool
         $this->funds = new Funds($http);
         $this->government = new Government($http);
         $this->iceSwap = new IceSwap($http);
+        $this->identifiers = new Identifiers($http);
         $this->index = new Index($http);
         $this->institutional = new Institutional($http);
         $this->interestRates = new InterestRates($http);
